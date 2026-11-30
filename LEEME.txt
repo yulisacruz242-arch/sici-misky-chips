@@ -1,0 +1,44 @@
+SIMULADOR SICI - MISKY CHIPS S.A.C.
+Costeo en dos fases con el metodo directo (Grupo 2)
+=================================================================
+
+COMO ABRIRLO (Windows)
+  1. Descomprime esta carpeta (no la abras desde dentro del .zip).
+  2. Doble clic en INICIAR_SIMULADOR.bat
+     (si Windows lo bloquea: clic derecho > Propiedades > Desbloquear).
+  3. Se abre en el navegador. Para cerrarlo, cierra la ventana negra.
+
+COMO ABRIRLO A MANO
+  python -m pip install -r requirements.txt
+  python -m streamlit run sici_misky_chips.py
+  y entra a http://localhost:8501
+
+ORDEN DE LAS PESTANAS (el de la explicacion del docente)
+  1 Materiales          lista de materiales (un precio por insumo) y receta
+  2 Mano de obra        sueldo x (1 + ratio 70 %) -> costo por minuto
+  3 Tabla CIF           MOI de auxiliares, recibos y ratios de distribucion
+  4 CIF 1er nivel       recibos x ratios a auxiliares y productivos
+  5 CIF 2do nivel       metodo directo: auxiliares -> procesos productivos
+  6 Minutos y tasas     minutos por proceso y tasa CIF de cada proceso
+  7 Tarjeta de costos   materiales + MOD + CIF = costo de fabricacion
+  8 Precio y rentab.    precio de venta - costo = margen bruto por producto
+  Ordenes (MRP), Escenarios y Bitacora de formulas
+
+NOVEDADES v6 (retroalimentacion del docente)
+  - Orden: Materiales > Mano de obra > CIF 1er nivel > CIF 2do nivel > Tasa CIF >
+    Tarjeta de costos. Todo por lote de 100 bolsas.
+  - Receta producto por producto y por 100 bolsas; bolsas y etiquetas por millar.
+  - MOI con sueldo + 70 %; un almacenero compartido 50 % / 50 %.
+  - Depreciacion = valor de compra / 5 anos / 12, directo a cada area.
+  - Tasa CIF = CIF del proceso / (operarios x 12,342.86 min).
+  - Tiempo real = ciclo / 0.90 / 0.95 (eficiencia y ausentismo del video del docente).
+  - Para el link: ver COMO_PUBLICAR_LINK.txt
+
+NOVEDADES v4 (valor agregado)
+  - Inicio: tarjetas de indicadores, flujo del costo del mes y
+    SEMAFORO DE VALIDACION (8 chequeos: verde ok, ambar revisar, rojo error).
+  - Pestana 6: CAPACIDAD Y CUELLO DE BOTELLA (proceso que limita la planta,
+    produccion maxima con la misma mezcla y efecto de +1 operario).
+  - Pestana 8: PRECIO Y RENTABILIDAD (margen por bolsa y del mes, precio
+    con margen deseado). Los precios de venta son SUPUESTOS editables.
+  - Logo de Misky Chips (logo_misky_chips.svg / .png) y colores de marca.

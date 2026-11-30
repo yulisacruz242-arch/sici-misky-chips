@@ -1,0 +1,18 @@
+COMO OBTENER UN LINK DEL SIMULADOR (lo pide el docente)
+=======================================================
+Gratis, con Streamlit Community Cloud. Toma unos 10 minutos.
+
+1. Crear una cuenta en https://github.com (si no tienen).
+2. En GitHub: "New repository" -> nombre: sici-misky-chips -> Public -> Create.
+3. "Add file" -> "Upload files" -> arrastrar TODOS los archivos de esta carpeta
+   (sici_misky_chips.py, requirements.txt, favicon.png, logo_misky_chips.svg,
+   logo_misky_chips.png y la carpeta .streamlit) -> Commit changes.
+   Ojo: la carpeta .streamlit está oculta en Windows; si no aparece, se puede omitir.
+4. Entrar a https://share.streamlit.io e iniciar sesión con la cuenta de GitHub.
+5. "Create app" -> elegir el repositorio sici-misky-chips, rama main,
+   archivo principal: sici_misky_chips.py -> Deploy.
+6. En 2 o 3 minutos aparece el link (algo como https://sici-misky-chips.streamlit.app).
+   Ese link es el que se envía al docente: lo abre con un clic, sin instalar nada.
+
+Si la app "se duerme" por no usarse varios días, basta con abrir el link y
+pulsar "Yes, get this app back up".
