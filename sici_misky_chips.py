@@ -213,9 +213,18 @@ def caso_base():
                            columns=["Orden", "Producto", "Bolsas"])
 
     bitacora = pd.DataFrame([
-        ["", "Claude (Anthropic)", "Programó el simulador según la explicación del docente",
-         "Revisamos el cuadre del CIF y la tarjeta de costos"],
-        ["", "Tutor del curso (Gemini)", "Auditó el código y sugirió mejoras", "Implementadas y verificadas"],
+        ["Nov. 2026", "Gemini · Tutor del curso (Gem del docente)",
+         "Evaluó el simulador con la rúbrica y sugirió mejoras: validaciones y mensajes de error",
+         "Aplicamos las sugerencias y probamos datos que no cuadran"],
+        ["Nov. 2026", "Gemini", "Propuso el gráfico de barras apiladas al 100 % de la estructura del costo",
+         "Lo integramos en Inicio y comprobamos que cada barra sume 100 %"],
+        ["Nov. 2026", "Gemini", "Auditó el código y armó una tabla de verificación de las fórmulas",
+         "Revisamos cada fórmula contra la Bitácora de fórmulas"],
+        ["Nov. 2026", "Claude (Anthropic)",
+         "Programó el simulador en Python según la explicación del docente y aplicó su retroalimentación",
+         "Comparamos con el ejemplo de clase: tasa MOD, 1er y 2do nivel, tasa CIF"],
+        ["Nov. 2026", "Grupo 2", "Validación manual con calculadora",
+         "Tasa P1 = 7,081.70 ÷ (8 × 12,342.86) = S/ 0.0717 por minuto"],
     ], columns=["Fecha", "Herramienta", "Qué hizo", "Cómo lo validamos"])
 
     return {"parametros": parametros, "carga_social": carga_social, "productos": productos,
